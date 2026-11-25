@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "vco": {
+      "command": "npx",
+      "args": ["-y", "@whitesky.cloud/vco-mcp-server@0.1.0"],
+      "env": {
+        "WSKY_VCO_URL": "${user_config.vco_url}",
+        "WSKY_VCO_IAM_URL": "${user_config.vco_iam_url}",
+        "WSKY_VCO_TOKEN": "${user_config.vco_token}"
+      }
+    }
+  }
+}

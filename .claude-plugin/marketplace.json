@@ -1,0 +1,12 @@
+{
+  "name": "whitesky",
+  "owner": { "name": "whitesky.cloud", "url": "https://whitesky.cloud" },
+  "description": "Claude plugins from whitesky.cloud.",
+  "plugins": [
+    {
+      "name": "whitesky-vco",
+      "source": "./",
+      "description": "Manage whitesky.cloud / GIG Cloud infrastructure from Claude Code."
+    }
+  ]
+}

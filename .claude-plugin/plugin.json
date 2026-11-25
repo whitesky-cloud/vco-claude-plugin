@@ -1,0 +1,37 @@
+{
+  "name": "whitesky-vco",
+  "displayName": "whitesky.cloud VCO",
+  "version": "0.1.0",
+  "description": "Manage whitesky.cloud / GIG Cloud infrastructure from Claude Code: cloudspaces, virtual machines, GPUs, disks, networking, ingress, DNS and object storage. Runs the open-source VCO MCP server locally against your own VCO with your own service-account token.",
+  "author": {
+    "name": "whitesky.cloud",
+    "url": "https://whitesky.cloud"
+  },
+  "homepage": "https://gitlab.whitesky.cloud/whitesky-oss/vco-mcp-server",
+  "repository": "https://gitlab.whitesky.cloud/whitesky-oss/vco-mcp-server",
+  "license": "Apache-2.0",
+  "keywords": ["whitesky", "vco", "gig", "cloud", "infrastructure", "virtual-machines", "mcp"],
+  "documentationUrl": "https://gitlab.whitesky.cloud/whitesky-oss/vco-mcp-server/-/blob/main/README.md",
+  "supportUrl": "https://gitlab.whitesky.cloud/whitesky-oss/vco-mcp-server/-/issues",
+  "userConfig": {
+    "vco_url": {
+      "type": "string",
+      "title": "VCO API URL",
+      "description": "Your VCO's API base, e.g. https://console.example.com/api/1",
+      "required": true
+    },
+    "vco_iam_url": {
+      "type": "string",
+      "title": "IAM URL",
+      "description": "The IAM host that issued your service-account token, e.g. https://iam.example.com",
+      "required": true
+    },
+    "vco_token": {
+      "type": "string",
+      "title": "Service-account token",
+      "description": "A VCO service-account JWT. Stored in your system credential store, never in settings files. Its role decides what Claude can do.",
+      "required": true,
+      "sensitive": true
+    }
+  }
+}
