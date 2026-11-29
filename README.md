@@ -17,7 +17,7 @@ for you; it adds no code of its own.
 In Claude Code:
 
 ```
-/plugin marketplace add <github-owner>/<repo>
+/plugin marketplace add whitesky-cloud/claude-plugins
 /plugin install whitesky-vco@whitesky
 ```
 
