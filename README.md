@@ -17,8 +17,8 @@ for you; it adds no code of its own.
 In Claude Code:
 
 ```
-/plugin marketplace add whitesky-cloud/claude-plugins
-/plugin install whitesky-vco@whitesky
+/plugin marketplace add whitesky-cloud/vco-claude-plugin
+/plugin install whitesky-vco@whitesky-vco
 ```
 
 Claude Code asks for three values when the plugin is enabled:
