@@ -10,7 +10,17 @@
   "homepage": "https://gitlab.whitesky.cloud/whitesky-oss/vco-mcp-server",
   "repository": "https://gitlab.whitesky.cloud/whitesky-oss/vco-mcp-server",
   "license": "Apache-2.0",
-  "keywords": ["whitesky", "vco", "gig", "cloud", "infrastructure", "virtual-machines", "mcp"],
+  "keywords": [
+    "whitesky",
+    "vco",
+    "gig",
+    "cloud",
+    "infrastructure",
+    "virtual-machines",
+    "mcp"
+  ],
+  "documentationUrl": "https://gitlab.whitesky.cloud/whitesky-oss/vco-mcp-server/-/blob/main/README.md",
+  "supportUrl": "https://gitlab.whitesky.cloud/whitesky-oss/vco-mcp-server/-/issues",
   "userConfig": {
     "vco_url": {
       "type": "string",
