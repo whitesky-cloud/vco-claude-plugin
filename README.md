@@ -1,7 +1,6 @@
 # whitesky.cloud VCO plugin for Claude Code
 
-Lets Claude Code work with your [whitesky.cloud](https://whitesky.cloud) / GIG
-Cloud infrastructure — cloudspaces, virtual machines, GPUs, disks, networking,
+Lets Claude Code work with your [whitesky.cloud](https://whitesky.cloud) infrastructure — cloudspaces, virtual machines, GPUs, disks, networking,
 ingress, DNS and object storage — by asking in plain language. The plugin
 installs and configures the open-source
 [VCO MCP server](https://gitlab.whitesky.cloud/whitesky-oss/vco-mcp-server)

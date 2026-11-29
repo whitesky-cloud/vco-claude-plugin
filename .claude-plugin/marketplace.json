@@ -6,7 +6,7 @@
     {
       "name": "whitesky-vco",
       "source": "./",
-      "description": "Manage whitesky.cloud / GIG Cloud infrastructure from Claude Code."
+      "description": "Manage whitesky.cloud infrastructure from Claude Code."
     }
   ]
 }

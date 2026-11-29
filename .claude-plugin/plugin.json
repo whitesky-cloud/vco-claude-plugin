@@ -2,7 +2,7 @@
   "name": "whitesky-vco",
   "displayName": "whitesky.cloud VCO",
   "version": "0.2.0",
-  "description": "Manage whitesky.cloud / GIG Cloud infrastructure from Claude Code: cloudspaces, virtual machines, GPUs, disks, networking, ingress, DNS and object storage. Runs the open-source VCO MCP server locally against your own VCO with your own service-account token.",
+  "description": "Manage whitesky.cloud infrastructure from Claude Code: cloudspaces, virtual machines, GPUs, disks, networking, ingress, DNS and object storage. Runs the open-source VCO MCP server locally against your own VCO with your own service-account token.",
   "icon": "./logo.png",
   "author": {
     "name": "whitesky.cloud",
