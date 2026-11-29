@@ -45,7 +45,7 @@ or re-enter a fresh token from `/plugin` when it lapses.
 ## What it runs, and where data goes
 
 - On start, Claude Code runs exactly
-  `npx -y @whitesky.cloud/vco-mcp-server@0.1.0` — a pinned version of the
+  `npx -y @whitesky.cloud/vco-mcp-server@0.2.0` — a pinned version of the
   [npm package](https://www.npmjs.com/package/@whitesky.cloud/vco-mcp-server),
   built from the public source linked above. `npx` downloads it from the npm
   registry the first time.
@@ -67,7 +67,7 @@ prompt — generate the rules and merge them into your project's
 `.claude/settings.json`:
 
 ```bash
-npx -y @whitesky.cloud/vco-mcp-server@0.1.0 --allow-rules plugin_whitesky-vco_vco
+npx -y @whitesky.cloud/vco-mcp-server@0.2.0 --allow-rules plugin_whitesky-vco_vco
 ```
 
 The rules are generated from each tool's tier, one rule per read tool, so no
@@ -75,7 +75,7 @@ pattern can quietly cover a delete.
 
 ## Tools
 
-The full list — 124 tools, each with its arguments, what it returns and whether
+The full list — 131 tools, each with its arguments, what it returns and whether
 it reads, writes or destroys — is in the
 [tool reference](https://gitlab.whitesky.cloud/whitesky-oss/vco-mcp-server/-/blob/main/README.md#tools).
 Known behaviours of the platform worth knowing before you rely on it are in

@@ -1,7 +1,7 @@
 {
   "name": "whitesky-vco",
   "displayName": "whitesky.cloud VCO",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Manage whitesky.cloud / GIG Cloud infrastructure from Claude Code: cloudspaces, virtual machines, GPUs, disks, networking, ingress, DNS and object storage. Runs the open-source VCO MCP server locally against your own VCO with your own service-account token.",
   "author": {
     "name": "whitesky.cloud",
@@ -11,8 +11,6 @@
   "repository": "https://gitlab.whitesky.cloud/whitesky-oss/vco-mcp-server",
   "license": "Apache-2.0",
   "keywords": ["whitesky", "vco", "gig", "cloud", "infrastructure", "virtual-machines", "mcp"],
-  "documentationUrl": "https://gitlab.whitesky.cloud/whitesky-oss/vco-mcp-server/-/blob/main/README.md",
-  "supportUrl": "https://gitlab.whitesky.cloud/whitesky-oss/vco-mcp-server/-/issues",
   "userConfig": {
     "vco_url": {
       "type": "string",
