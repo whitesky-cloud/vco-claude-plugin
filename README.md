@@ -18,9 +18,12 @@ In Claude Code:
 ```
 /plugin marketplace add whitesky-cloud/vco-claude-plugin
 /plugin install whitesky-vco@whitesky-vco
+/plugin configure whitesky-vco@whitesky-vco
+/reload-plugins
 ```
 
-Claude Code asks for three values when the plugin is enabled:
+Installing from the `/plugin` menu asks for the three values below; the typed
+`/plugin install` does not, so run `/plugin configure` to set them:
 
 | Setting | What it is |
 |---|---|
