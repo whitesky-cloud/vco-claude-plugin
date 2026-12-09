@@ -58,7 +58,7 @@
       "type": "boolean",
       "title": "Commands and files inside virtual machines",
       "description": "Run scripts and read or write files inside a virtual machine, as root, through its guest agent. Powerful: every run asks first.",
-      "default": true
+      "default": false
     },
     "toolset_disks": {
       "type": "boolean",
