@@ -2,11 +2,33 @@
   "mcpServers": {
     "vco": {
       "command": "npx",
-      "args": ["-y", "@whitesky.cloud/vco-mcp-server@0.2.1"],
+      "args": [
+        "-y",
+        "@whitesky.cloud/vco-mcp-server@0.2.1"
+      ],
       "env": {
         "WSKY_VCO_URL": "${user_config.vco_url}",
         "WSKY_VCO_IAM_URL": "${user_config.vco_iam_url}",
-        "WSKY_VCO_TOKEN": "${user_config.vco_token}"
+        "WSKY_VCO_TOKEN": "${user_config.vco_token}",
+        "WSKY_VCO_TOOLSET_CLOUDSPACES": "${user_config.toolset_cloudspaces}",
+        "WSKY_VCO_TOOLSET_VMS": "${user_config.toolset_vms}",
+        "WSKY_VCO_TOOLSET_VM_GUEST": "${user_config.toolset_vm_guest}",
+        "WSKY_VCO_TOOLSET_DISKS": "${user_config.toolset_disks}",
+        "WSKY_VCO_TOOLSET_IMAGES": "${user_config.toolset_images}",
+        "WSKY_VCO_TOOLSET_VM_NETWORK": "${user_config.toolset_vm_network}",
+        "WSKY_VCO_TOOLSET_CLOUDSPACE_NETWORK": "${user_config.toolset_cloudspace_network}",
+        "WSKY_VCO_TOOLSET_INGRESS": "${user_config.toolset_ingress}",
+        "WSKY_VCO_TOOLSET_DNS": "${user_config.toolset_dns}",
+        "WSKY_VCO_TOOLSET_OBJECT_STORAGE": "${user_config.toolset_object_storage}",
+        "WSKY_VCO_TOOLSET_GPUS": "${user_config.toolset_gpus}",
+        "WSKY_VCO_TOOLSET_BACKUPS": "${user_config.toolset_backups}",
+        "WSKY_VCO_TOOLSET_USAGE": "${user_config.toolset_usage}",
+        "WSKY_VCO_TOOLSET_AUDIT": "${user_config.toolset_audit}",
+        "WSKY_VCO_TOOLSET_KUBERNETES": "${user_config.toolset_kubernetes}",
+        "WSKY_VCO_TOOLSET_VDI": "${user_config.toolset_vdi}",
+        "WSKY_VCO_TOOLSET_ACCESS": "${user_config.toolset_access}",
+        "WSKY_VCO_TOOLSET_BILLING": "${user_config.toolset_billing}",
+        "WSKY_VCO_TOOLSET_NOTES": "${user_config.toolset_notes}"
       }
     }
   }

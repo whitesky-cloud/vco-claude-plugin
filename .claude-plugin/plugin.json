@@ -41,6 +41,120 @@
       "description": "A VCO service-account JWT. Stored in your system credential store, never in settings files. Its role decides what Claude can do.",
       "required": true,
       "sensitive": true
+    },
+    "toolset_cloudspaces": {
+      "type": "boolean",
+      "title": "Cloudspaces",
+      "description": "Create, rename, resize, switch off, delete and restore cloudspaces.",
+      "default": true
+    },
+    "toolset_vms": {
+      "type": "boolean",
+      "title": "Virtual machines",
+      "description": "Create, start, stop, resize, move and delete virtual machines, and keep them on separate hosts with anti-affinity groups.",
+      "default": true
+    },
+    "toolset_vm_guest": {
+      "type": "boolean",
+      "title": "Commands and files inside virtual machines",
+      "description": "Run scripts and read or write files inside a virtual machine, as root, through its guest agent. Powerful: every run asks first.",
+      "default": true
+    },
+    "toolset_disks": {
+      "type": "boolean",
+      "title": "Disks and snapshots",
+      "description": "Create, resize, attach, snapshot and delete disks.",
+      "default": true
+    },
+    "toolset_images": {
+      "type": "boolean",
+      "title": "Images and CD-ROMs",
+      "description": "Manage the operating system images and CD-ROM images virtual machines are made from.",
+      "default": true
+    },
+    "toolset_vm_network": {
+      "type": "boolean",
+      "title": "Virtual machine networking",
+      "description": "Connect virtual machines to external networks and set their IP addresses.",
+      "default": true
+    },
+    "toolset_cloudspace_network": {
+      "type": "boolean",
+      "title": "Cloudspace networking",
+      "description": "Port forwards, external networks, routes, the default gateway, WireGuard and connections between cloudspaces.",
+      "default": true
+    },
+    "toolset_ingress": {
+      "type": "boolean",
+      "title": "Publishing services",
+      "description": "Server pools, reverse proxies, load balancers and their certificates: how a service is reached from outside.",
+      "default": true
+    },
+    "toolset_dns": {
+      "type": "boolean",
+      "title": "DNS",
+      "description": "Domains and DNS records.",
+      "default": true
+    },
+    "toolset_object_storage": {
+      "type": "boolean",
+      "title": "Object storage",
+      "description": "Object spaces, buckets, access keys and lifecycle rules.",
+      "default": true
+    },
+    "toolset_gpus": {
+      "type": "boolean",
+      "title": "GPUs",
+      "description": "Reserve virtual GPUs and attach them to virtual machines.",
+      "default": true
+    },
+    "toolset_backups": {
+      "type": "boolean",
+      "title": "Backups",
+      "description": "Back up virtual machines, restore them, and manage backup policies and targets.",
+      "default": true
+    },
+    "toolset_usage": {
+      "type": "boolean",
+      "title": "Usage and costs",
+      "description": "What is used and what it costs, per location, cloudspace, virtual machine and disk.",
+      "default": true
+    },
+    "toolset_audit": {
+      "type": "boolean",
+      "title": "Audit logs",
+      "description": "Who changed what, and when.",
+      "default": true
+    },
+    "toolset_kubernetes": {
+      "type": "boolean",
+      "title": "Kubernetes",
+      "description": "Rancher management clusters, Kubernetes clusters and their node pools, including kubeconfigs.",
+      "default": false
+    },
+    "toolset_vdi": {
+      "type": "boolean",
+      "title": "Virtual desktops",
+      "description": "Virtual desktop profiles, golden images, who may use them, and active sessions.",
+      "default": false
+    },
+    "toolset_access": {
+      "type": "boolean",
+      "title": "Users and access",
+      "description": "Roles, who has them, and service accounts. Changes here widen or remove access, so every one asks first.",
+      "default": false
+    },
+    "toolset_billing": {
+      "type": "boolean",
+      "title": "Invoices and licenses",
+      "description": "Invoices, prices and licenses.",
+      "default": false
+    },
+    "toolset_notes": {
+      "type": "boolean",
+      "title": "Notes",
+      "description": "The notes attached to virtual machines, disks and object spaces.",
+      "default": false
     }
   }
 }
