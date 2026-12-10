@@ -1,13 +1,15 @@
 # whitesky.cloud VCO plugin for Claude Code
 
-Lets Claude Code work with your [whitesky.cloud](https://whitesky.cloud) infrastructure — cloudspaces, virtual machines, GPUs, disks, networking,
-ingress, DNS and object storage — by asking in plain language. The plugin
+Lets Claude Code work with your [whitesky.cloud](https://whitesky.cloud) infrastructure — cloudspaces, virtual machines, disks, networking,
+ingress, DNS, object storage, GPUs, backups, Kubernetes, virtual desktops,
+access and costs — by asking in plain language. The plugin
 installs and configures the open-source
 [VCO MCP server](https://gitlab.whitesky.cloud/whitesky-oss/vco-mcp-server)
 for you; it adds no code of its own.
 
-> **This changes real infrastructure.** Most of the server's tools create,
-> modify or delete resources, and one runs commands as root inside a VM. What
+> **This changes real infrastructure.** Many of the server's tools create,
+> modify or delete resources, and one toolset (off by default) runs commands as
+> root inside a VM. What
 > Claude can actually do is decided by the role on the token you give it — use
 > a read-only role if you only want answers. See [Permissions](#permissions).
 
@@ -44,10 +46,31 @@ nothing there.
 refreshed and stops working when it expires. Issue one with `offline_access`,
 or re-enter a fresh token from `/plugin` when it lapses.
 
+## Toolsets
+
+The server's 355 tools come in 20 toolsets, and the plugin offers one checkbox
+per toolset (19 of them; the basics are always on). Fewer tools means Claude
+chooses better among them, so switch on only what you use. With the defaults,
+243 tools are on.
+
+On by default: cloudspaces, virtual machines, disks and snapshots, images and
+CD-ROMs, virtual machine networking, cloudspace networking, publishing services,
+DNS, object storage, GPUs, backups, usage and costs, and audit logs.
+
+Off by default: **commands and files inside virtual machines** (running scripts
+as root through the guest agent), Kubernetes, virtual desktops, users and
+access, invoices and licenses, and notes.
+
+To change them: `/plugin` → **Installed** → the plugin → **Configure**, tick or
+untick, then restart the session. If you ask for something whose toolset is
+off, Claude tells you which one to switch on rather than working around it.
+[Choosing toolsets](http://whitesky-oss.pages.gig.tech/vco-mcp-server/getting-started/toolsets/)
+describes each one.
+
 ## What it runs, and where data goes
 
 - On start, Claude Code runs exactly
-  `npx -y @whitesky.cloud/vco-mcp-server@0.2.1` — a pinned version of the
+  `npx -y @whitesky.cloud/vco-mcp-server@0.3.0` — a pinned version of the
   [npm package](https://www.npmjs.com/package/@whitesky.cloud/vco-mcp-server),
   built from the public source linked above. `npx` downloads it from the npm
   registry the first time.
@@ -69,7 +92,7 @@ prompt — generate the rules and merge them into your project's
 `.claude/settings.json`:
 
 ```bash
-npx -y @whitesky.cloud/vco-mcp-server@0.2.1 --allow-rules plugin_whitesky-vco_vco
+npx -y @whitesky.cloud/vco-mcp-server@0.3.0 --allow-rules plugin_whitesky-vco_vco
 ```
 
 The rules are generated from each tool's tier, one rule per read tool, so no
@@ -77,7 +100,7 @@ pattern can quietly cover a delete.
 
 ## Tools
 
-The full list — 131 tools, each with its arguments, what it returns and whether
+The full list — 355 tools in 20 toolsets, 243 of them on by default, each with its arguments, what it returns and whether
 it reads, writes or destroys — is in the
 [tool reference](https://gitlab.whitesky.cloud/whitesky-oss/vco-mcp-server/-/blob/main/README.md#tools).
 Known behaviours of the platform worth knowing before you rely on it are in

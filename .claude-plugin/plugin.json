@@ -1,8 +1,8 @@
 {
   "name": "whitesky-vco",
   "displayName": "whitesky.cloud VCO",
-  "version": "0.2.1",
-  "description": "Manage whitesky.cloud infrastructure from Claude Code: cloudspaces, virtual machines, GPUs, disks, networking, ingress, DNS and object storage. Runs the open-source VCO MCP server locally against your own VCO with your own service-account token.",
+  "version": "0.3.0",
+  "description": "Manage whitesky.cloud infrastructure from Claude Code: cloudspaces, virtual machines, disks, networking, ingress, DNS, object storage, GPUs, backups, Kubernetes, virtual desktops, access and costs, switched on and off per toolset. Runs the open-source VCO MCP server locally against your own VCO with your own service-account token.",
   "icon": "./logo.png",
   "author": {
     "name": "whitesky.cloud",
@@ -117,7 +117,7 @@
     "toolset_usage": {
       "type": "boolean",
       "title": "Usage and costs",
-      "description": "What is used and what it costs, per location, cloudspace, virtual machine and disk.",
+      "description": "What is used and what it costs, per location, cloudspace, virtual machine and disk, and where licence notices are sent (email or webhook).",
       "default": true
     },
     "toolset_audit": {
@@ -153,7 +153,7 @@
     "toolset_notes": {
       "type": "boolean",
       "title": "Notes",
-      "description": "The notes attached to virtual machines, disks and object spaces.",
+      "description": "The notes attached to virtual machines, disks, cloudspaces and object spaces.",
       "default": false
     }
   }

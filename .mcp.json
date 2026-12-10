@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@whitesky.cloud/vco-mcp-server@0.2.1"
+        "@whitesky.cloud/vco-mcp-server@0.3.0"
       ],
       "env": {
         "WSKY_VCO_URL": "${user_config.vco_url}",
