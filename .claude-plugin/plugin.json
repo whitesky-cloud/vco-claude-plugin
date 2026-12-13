@@ -141,7 +141,7 @@
     "toolset_access": {
       "type": "boolean",
       "title": "Users and access",
-      "description": "Roles, who has them, and service accounts. Changes here widen or remove access, so every one asks first.",
+      "description": "Roles, who has them, and service accounts. Anything that widens access is refused; taking access away asks first.",
       "default": false
     },
     "toolset_billing": {
